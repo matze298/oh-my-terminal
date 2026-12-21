@@ -7,31 +7,41 @@ failing assertion, reproduce it, then decide whether to change the code or
 the test. A small model can find the assertion. Save the expensive review
 for the point where two fixes pass the tests but change different behavior.
 
-If ChatGPT already covers your work, start there. Add OpenRouter when
-you need a second opinion, hit a plan limit or want to try an open-weight
-model. Check what you already pay for before buying credits.
-For example, on the benchmark below, ten tasks at Sol Medium cost **$4.70**
-on average. At Astra High they cost **$23.90**. Both settings might already
-be available through your plan.
+If **Luna High** usually gets the change right, keep it as your default.
+Use DeepSeek for long searches and repeated test runs when you want to
+save your ChatGPT allowance. Give Sol a small failing example when you
+get stuck. Save Astra for a decision where a wrong answer would be costly.
+
+### How to stretch a Plus allowance
+
+For the same number of output tokens, OpenAI's [standard Codex credit rates](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business)
+are **12.5 credits per million** for Luna, **250** for Sol and **1,000**
+for Astra. Those are paid credit rates. They don't tell you exactly how
+many requests fit in your included allowance. Different models also use
+different numbers of tokens to finish the same job.
+
+Check `/status` before and after a few similar tasks. If a long session
+uses too much of your limit, start a fresh one with the failing command,
+the error and the relevant diff. Keep private code on an approved provider.
 
 | What you're doing | Where I'd start | What to check yourself |
 | --- | --- | --- |
-| Sorting logs, finding callers, drafting a small test | GPT-6 Luna Medium | Confirm the file and line. Run the test against the old code. |
-| Fixing a bug across several files | GPT-6.2 Sol Medium | Reproduce the failure first. Review the diff and run the affected tests. |
-| Getting an independent review or working past a plan limit | DeepSeek V4.1 Flash Max | Give it the failing test in a fresh session. Compare its diagnosis with yours. |
+| Sorting logs, finding callers, drafting a small test | GPT-6 Luna High | Confirm the file and line. Run the test against the old code. |
+| Diagnosing a bug after Luna stalls | GPT-6.2 Sol Medium | Reproduce the failure first. Review the diff and run the affected tests. |
+| Exploring a repo or getting a second opinion | DeepSeek V4.1 Flash Max | Give it the failing test in a fresh session. Compare its diagnosis with yours. |
 | Deciding between risky fixes | GPT-6.3 Astra High | Ask which assumption would break each fix. Verify it before merging. |
 
 If a model misses the bug, give it a smaller reproducer before increasing
 the thinking budget. On your own project, compare **cost per accepted fix**
 and minutes spent reviewing. Count retries and reverted patches too.
 
-### Price and performance by thinking mode
+### Pareto frontier by thinking mode
 
 The **Pareto frontier** connects the settings where no other option here
 costs less for the same score or scores higher for the same or lower cost.
 Look up and left for better value. The horizontal scale is logarithmic.
 
-![Cost versus Intelligence Index. Luna covers the cheapest tasks, Sol the middle and Astra the highest scores. Exact values follow.](model-frontier.svg)
+[Open the full-size graph](model-frontier.svg)\n\n![Cost versus Intelligence Index. Luna covers the cheapest tasks, Sol the middle and Astra the highest scores. Exact values follow.](model-frontier.svg)
 
 Each cell gives **Intelligence Index points / average USD per task**.
 Bold cells are on the frontier. A dash means no comparable result in this
@@ -44,7 +54,7 @@ snapshot. Follow the model links for the measurements.
 | [GPT-6.3 Astra](https://aistats.jonathanrreed.com/models/gpt-6-3-astra-high) | **39 / $0.41** | 54 / $1.20 | **58 / $2.39** | **59 / $3.37** | **61 / $8.06** | — |
 | [DeepSeek V4.1 Flash 1214](https://aistats.jonathanrreed.com/models/deepseek-v4-1-flash-1214-high) | — | — | 36 / $0.96 | — | 38 / $0.97 | — |
 | [Mistral 5 Flash](https://artificialanalysis.ai/models/mistral-5-0-flash) | — | — | — | — | 37 / $0.99 | — |
-| [Kimi K3.1 Pro](https://aistats.jonathanrreed.com/models/kimi-k3-1-pro) | — | — | — | — | — | default 43 / $4.59 |
+| [Kimi K3.1 Pro](https://aistats.jonathanrreed.com/models/kimi-k3-1-pro) | — | — | — | — | 43 / $4.59 | — |
 
 Three comparisons matter when you choose a model.
 
@@ -60,7 +70,7 @@ Three comparisons matter when you choose a model.
   Kimi scored highest of the three open models here. DeepSeek and Mistral
   were close at about $1 each.
 
-**Data as of 21 December 2026.** The [Artificial Analysis leaderboard](https://artificialanalysis.ai/leaderboards/models)
+**Data as of 21 December 2026.** See the [Artificial Analysis comparison](https://artificialanalysis.ai/models). The [leaderboard](https://artificialanalysis.ai/leaderboards/models)
 reports Intelligence Index v5.1 and weighted average API cost per benchmark
 task. The linked AI Stats tables break out reasoning modes. The index covers
 coding and other work. A score of 48 does not mean 48% of patches pass.
@@ -68,6 +78,33 @@ These costs include reasoning tokens and reflect benchmark usage, not your
 subscription bill or a live OpenRouter quote. The frontier uses the rounded
 values shown and ignores speed. [GPT-6 Sol](https://artificialanalysis.ai/models/gpt-6-sol)
 lacks a comparable v5.1 score, so the table uses GPT-6.2 Sol.
+
+### What DeepSeek costs through OpenRouter
+
+The graph above uses benchmark costs. The $0.97 for [Flash 1214 Max](https://artificialanalysis.ai/models/deepseek-v4-1-flash)
+uses DeepSeek's own pricing. To estimate your OpenRouter bill, use the
+token counts in your activity log. The benchmark average alone doesn't
+tell us which input tokens another provider would serve from cache.
+
+Here is a separate example with **50 million input and 5 million output
+tokens** across many requests. The last column assumes 45 million of those
+input tokens are cached. Prices are USD per million tokens, before fees
+and tax.
+
+| [OpenRouter route](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | New input | Cached input | Output | Total at 90% cached |
+| --- | ---: | ---: | ---: | ---: |
+| Relace Prime | $0.02 | $0.014 | $0.10 | $1.23 |
+| Sail Research | $0.09 | $0.0006 | $0.30 | $1.98 |
+| Doubleword | $0.07 | $0.0049 | $0.32 | $2.17 |
+| Prime Intellect | $0.12 | $0.0024 | $0.48 | $3.11 |
+
+![DeepSeek Flash 1214 costs as cache reuse grows from zero to 90 percent. Relace Prime costs the least in this example.](deepseek-routing.svg)
+
+For Relace Prime the calculation is `5 × 0.02 + 45 × 0.014 + 5 × 0.10 = $1.23`.
+These are example endpoints on 21 December 2026. A model ID alone doesn't
+select a specific provider. Check [Activity](https://openrouter.ai/activity)
+for the actual route, cached tokens and cost. The OpenRouter request uses
+separate billing and leaves your ChatGPT allowance available for later.
 
 ## Choose a setup
 
@@ -130,7 +167,13 @@ test after switching providers to check that tool calls work.
 ### Change the reasoning effort for one run
 
 Use `/model` to see which models and effort levels your account offers.
-For example, if Sol is available, repeat the test in a fresh session.
+To run Luna High for one session, use the following command.
+
+```sh
+codex -m gpt-6-luna -c 'model_reasoning_effort="high"' --sandbox read-only
+```
+
+If Luna stalls, try Sol Medium with the same test.
 
 ```sh
 codex -m gpt-6.2-sol -c 'model_reasoning_effort="medium"' --sandbox read-only
