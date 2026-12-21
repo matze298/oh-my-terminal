@@ -3,7 +3,7 @@
 <desc id="desc">The cost frontier runs from Luna Low to Astra Max. Sol Medium scores 48 for 47 cents. The table below lists all points.</desc>
 <rect width="1040" height="548" fill="#fafbfc"/>
 <g font-family="DejaVu Sans, sans-serif" font-size="15" fill="#23374a">
-<text x="70" y="30" text-anchor="start">Intelligence Index v5.1 ↑</text>
+<text x="70" y="30" text-anchor="start">Artificial Analysis v5.1     /     Intelligence Index ↑</text>
 <text x="770" y="30" text-anchor="start">Pareto frontier</text>
 <text x="920" y="30" text-anchor="start">Other settings</text>
 <circle cx="756" cy="24" r="6" fill="#007467"/><path d="M898 20l8 8m-8 0l8 -8" stroke="#af4a22" stroke-width="2.5"/>
@@ -43,7 +43,7 @@
 <text x="904" y="491" text-anchor="middle">$5</text>
 <path d="M985 55 L985 466" stroke="#dae2e8"/>
 <text x="985" y="491" text-anchor="middle">$10</text>
-<text x="520" y="527" text-anchor="middle">Average API cost per benchmark task (USD, log scale)</text>
+<text x="520" y="527" text-anchor="middle">Average cost per benchmark task (USD, log scale) · 21 Dec 2026</text>
 <polyline fill="none" stroke="#007467" stroke-width="3" points="91,408 365,362 458,343 501,330 539,232 611,213 627,154 665,135 679,128 731,115 818,89 858,83 960,70"/>
 <g transform="translate(91 408)"><title>Luna low · $0.0048 · 9</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
 <g transform="translate(365 362)"><title>Luna medium · $0.05 · 16</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
@@ -64,10 +64,11 @@
 <g transform="translate(711 232)"><title>DeepSeek high · $0.96 · 36</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
 <g transform="translate(712 219)"><title>DeepSeek max · $0.97 · 38</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
 <g transform="translate(715 226)"><title>Mistral max · $0.99 · 37</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
-<g transform="translate(894 187)"><title>Kimi default · $4.59 · 43</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
+<g transform="translate(894 187)"><title>Kimi max · $4.59 · 43</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
 <text x="100" y="386" text-anchor="start">Luna low</text>
 <text x="360" y="344" text-anchor="end">Luna medium</text>
 <text x="565" y="332" text-anchor="start">Luna max</text>
+<text x="450" y="378" text-anchor="start">Luna high</text>
 <text x="487" y="435" text-anchor="start">Luna off</text>
 <text x="502" y="228" text-anchor="end">Sol low</text>
 <text x="626" y="210" text-anchor="start">Astra low</text>
@@ -76,7 +77,7 @@
 <text x="747" y="147" text-anchor="start">Astra medium</text>
 <text x="807" y="70" text-anchor="end">Astra high</text>
 <text x="970" y="52" text-anchor="end">Astra max</text>
-<text x="908" y="210" text-anchor="start">Kimi</text>
+<text x="900" y="210" text-anchor="start">Kimi max</text>
 <text x="756" y="251" text-anchor="start">DeepSeek high / max</text>
 <text x="756" y="272" text-anchor="start">Mistral max</text>
 <path d="M719 221 L749 245" stroke="#af4a22"/>
