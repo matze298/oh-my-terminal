@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="460" viewBox="0 0 1040 460" role="img" aria-labelledby="t d">
+<title id="t">DeepSeek V4.1 Flash 1214 on OpenRouter</title>
+<desc id="d">At 90 percent cached input, 50 million input and 5 million output tokens cost between 1.23 and 3.11 dollars on four example routes.</desc>
+<rect width="1040" height="460" fill="#fafbfc"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="16" fill="#23374a">
+<text x="62" y="31" fill="#23374a" text-anchor="start">DeepSeek V4.1 Flash 1214 on OpenRouter   /   50M input + 5M output tokens</text>
+<text x="787" y="31" fill="#23374a" text-anchor="start">Cost at 90% cached</text>
+<path d="M65 390 L750 390" stroke="#dae2e8" stroke-width="1"/>
+<text x="23" y="395" fill="#23374a" text-anchor="start">$0</text>
+<path d="M65 355 L750 355" stroke="#dae2e8" stroke-width="1"/>
+<text x="23" y="360" fill="#23374a" text-anchor="start">$1</text>
+<path d="M65 320 L750 320" stroke="#dae2e8" stroke-width="1"/>
+<text x="23" y="325" fill="#23374a" text-anchor="start">$2</text>
+<path d="M65 285 L750 285" stroke="#dae2e8" stroke-width="1"/>
+<text x="23" y="290" fill="#23374a" text-anchor="start">$3</text>
+<path d="M65 250 L750 250" stroke="#dae2e8" stroke-width="1"/>
+<text x="23" y="255" fill="#23374a" text-anchor="start">$4</text>
+<path d="M65 215 L750 215" stroke="#dae2e8" stroke-width="1"/>
+<text x="23" y="220" fill="#23374a" text-anchor="start">$5</text>
+<path d="M65 180 L750 180" stroke="#dae2e8" stroke-width="1"/>
+<text x="23" y="185" fill="#23374a" text-anchor="start">$6</text>
+<path d="M65 145 L750 145" stroke="#dae2e8" stroke-width="1"/>
+<text x="23" y="150" fill="#23374a" text-anchor="start">$7</text>
+<path d="M65 110 L750 110" stroke="#dae2e8" stroke-width="1"/>
+<text x="23" y="115" fill="#23374a" text-anchor="start">$8</text>
+<path d="M65 75 L750 75" stroke="#dae2e8" stroke-width="1"/>
+<text x="23" y="80" fill="#23374a" text-anchor="start">$9</text>
+<path d="M65 75 L65 390" stroke="#dae2e8" stroke-width="1"/>
+<text x="65" y="414" fill="#23374a" text-anchor="middle">0%</text>
+<path d="M179 75 L179 390" stroke="#dae2e8" stroke-width="1"/>
+<text x="179" y="414" fill="#23374a" text-anchor="middle">15%</text>
+<path d="M293 75 L293 390" stroke="#dae2e8" stroke-width="1"/>
+<text x="293" y="414" fill="#23374a" text-anchor="middle">30%</text>
+<path d="M407 75 L407 390" stroke="#dae2e8" stroke-width="1"/>
+<text x="407" y="414" fill="#23374a" text-anchor="middle">45%</text>
+<path d="M521 75 L521 390" stroke="#dae2e8" stroke-width="1"/>
+<text x="521" y="414" fill="#23374a" text-anchor="middle">60%</text>
+<path d="M635 75 L635 390" stroke="#dae2e8" stroke-width="1"/>
+<text x="635" y="414" fill="#23374a" text-anchor="middle">75%</text>
+<path d="M749 75 L749 390" stroke="#dae2e8" stroke-width="1"/>
+<text x="749" y="414" fill="#23374a" text-anchor="middle">90%</text>
+<text x="405" y="446" fill="#23374a" text-anchor="middle">Share of input tokens served from cache</text>
+<path d="M65 337.5 L749 346.95" stroke="#007467" stroke-width="3"/>
+<path d="M749 346.95 L780 364" stroke="#007467" stroke-width="1"/>
+<text x="787" y="369" fill="#007467" text-anchor="start">Relace Prime</text>
+<text x="1015" y="369" fill="#007467" text-anchor="end">$1.23</text>
+<path d="M65 180 L749 320.805" stroke="#7349a2" stroke-width="3"/>
+<path d="M749 320.805 L780 332" stroke="#7349a2" stroke-width="1"/>
+<text x="787" y="337" fill="#7349a2" text-anchor="start">Sail Research</text>
+<text x="1015" y="337" fill="#7349a2" text-anchor="end">$1.98</text>
+<path d="M65 211.49999999999997 L749 314.0325" stroke="#b65319" stroke-width="3"/>
+<path d="M749 314.0325 L780 300" stroke="#b65319" stroke-width="1"/>
+<text x="787" y="305" fill="#b65319" text-anchor="start">Doubleword</text>
+<text x="1015" y="305" fill="#b65319" text-anchor="end">$2.17</text>
+<path d="M65 96 L749 281.22" stroke="#215897" stroke-width="3"/>
+<path d="M749 281.22 L780 268" stroke="#215897" stroke-width="1"/>
+<text x="787" y="273" fill="#215897" text-anchor="start">Prime Intellect</text>
+<text x="1015" y="273" fill="#215897" text-anchor="end">$3.11</text>
+</g>
+</svg>
