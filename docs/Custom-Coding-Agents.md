@@ -1,19 +1,86 @@
-# Custom coding agents in Codex CLI and Pi
+# Choosing a coding model in Codex CLI and Pi
 
-Keep your usual ChatGPT login, try DeepSeek through OpenRouter for one
-session, and give Codex a reviewer you can reuse across projects. These are
-manual steps for Ubuntu, Debian and WSL. The terminal installer changes
-nothing here.
+## Why add a second model?
 
-| Goal | Start here |
-| --- | --- |
-| Keep using ChatGPT and add a reviewer | Steps 1, 2 and 5 |
-| Try a different model in Codex | Steps 1–4 |
-| Switch between providers in Pi | Step 6 |
+Suppose a test fails after a dependency update. You need to find the first
+failing assertion, reproduce it, then decide whether to change the code or
+the test. A small model can find the assertion. Save the expensive review
+for the point where two fixes pass the tests but change different behavior.
 
-The **provider** handles inference and billing. The **model** generates the
-response. A **custom agent** gives Codex a role and instructions for a task.
-Choose the provider when starting Codex. The reviewer inherits that choice.
+If ChatGPT already covers your work, start there. Add OpenRouter when
+you need a second opinion, hit a plan limit or want to try an open-weight
+model. Check what you already pay for before buying credits.
+For example, on the benchmark below, ten tasks at Sol Medium cost **$4.70**
+on average. At Astra High they cost **$23.90**. Both settings might already
+be available through your plan.
+
+| What you're doing | Where I'd start | What to check yourself |
+| --- | --- | --- |
+| Sorting logs, finding callers, drafting a small test | GPT-6 Luna Medium | Confirm the file and line. Run the test against the old code. |
+| Fixing a bug across several files | GPT-6.2 Sol Medium | Reproduce the failure first. Review the diff and run the affected tests. |
+| Getting an independent review or working past a plan limit | DeepSeek V4.1 Flash Max | Give it the failing test in a fresh session. Compare its diagnosis with yours. |
+| Deciding between risky fixes | GPT-6.3 Astra High | Ask which assumption would break each fix. Verify it before merging. |
+
+If a model misses the bug, give it a smaller reproducer before increasing
+the thinking budget. On your own project, compare **cost per accepted fix**
+and minutes spent reviewing. Count retries and reverted patches too.
+
+### Price and performance by thinking mode
+
+The **Pareto frontier** connects the settings where no other option here
+costs less for the same score or scores higher for the same or lower cost.
+Look up and left for better value. The horizontal scale is logarithmic.
+
+![Cost versus Intelligence Index. Luna covers the cheapest tasks, Sol the middle and Astra the highest scores. Exact values follow.](model-frontier.svg)
+
+Each cell gives **Intelligence Index points / average USD per task**.
+Bold cells are on the frontier. A dash means no comparable result in this
+snapshot. Follow the model links for the measurements.
+
+| Model | Low | Medium | High | Xhigh | Max | Other |
+| --- | --- | --- | --- | --- | --- | --- |
+| [GPT-6 Luna](https://aistats.jonathanrreed.com/models/gpt-6-luna-medium) | **9 / $0.0048** | **16 / $0.05** | **19 / $0.11** | **21 / $0.16** | 24 / $0.27 | off 9 / $0.16 |
+| [GPT-6.2 Sol](https://aistats.jonathanrreed.com/models/gpt-6-2-sol-medium) | **36 / $0.22** | **48 / $0.47** | **51 / $0.65** | **52 / $0.73** | **54 / $1.14** | — |
+| [GPT-6.3 Astra](https://aistats.jonathanrreed.com/models/gpt-6-3-astra-high) | **39 / $0.41** | 54 / $1.20 | **58 / $2.39** | **59 / $3.37** | **61 / $8.06** | — |
+| [DeepSeek V4.1 Flash 1214](https://aistats.jonathanrreed.com/models/deepseek-v4-1-flash-1214-high) | — | — | 36 / $0.96 | — | 38 / $0.97 | — |
+| [Mistral 5 Flash](https://artificialanalysis.ai/models/mistral-5-0-flash) | — | — | — | — | 37 / $0.99 | — |
+| [Kimi K3.1 Pro](https://aistats.jonathanrreed.com/models/kimi-k3-1-pro) | — | — | — | — | — | default 43 / $4.59 |
+
+Three comparisons matter when you choose a model.
+
+- **Try Sol Low before Luna Max.** Sol scored 36 for $0.22. Luna scored
+  24 for $0.27. Increasing effort on the cheaper model can cost more.
+- **Check the whole task price.** [DeepSeek Max](https://artificialanalysis.ai/models/deepseek-v4-1-flash)
+  averaged 235k output tokens per task at $1.20 per million.
+  [Sol Medium](https://artificialanalysis.ai/models/gpt-6-2-sol) averaged
+  16.8k at $10 per million. Including input and cache costs, DeepSeek
+  cost $0.97 versus Sol's $0.47. An OpenRouter discount can change that.
+- **Reserve Astra Max for a specific question.** Moving from High to Max
+  added three points and $5.67 per task. If you need open weights,
+  Kimi scored highest of the three open models here. DeepSeek and Mistral
+  were close at about $1 each.
+
+**Data as of 21 December 2026.** The [Artificial Analysis leaderboard](https://artificialanalysis.ai/leaderboards/models)
+reports Intelligence Index v5.1 and weighted average API cost per benchmark
+task. The linked AI Stats tables break out reasoning modes. The index covers
+coding and other work. A score of 48 does not mean 48% of patches pass.
+These costs include reasoning tokens and reflect benchmark usage, not your
+subscription bill or a live OpenRouter quote. The frontier uses the rounded
+values shown and ignores speed. [GPT-6 Sol](https://artificialanalysis.ai/models/gpt-6-sol)
+lacks a comparable v5.1 score, so the table uses GPT-6.2 Sol.
+
+## Choose a setup
+
+These steps run in Ubuntu, Debian or WSL without changing the installer.
+
+- For **ChatGPT only**, follow steps 1 and 2. Add the reviewer in step 5 if useful.
+- For **OpenRouter in Codex**, follow steps 1–4. Plain `codex` keeps your default.
+- For **Pi**, follow steps 1 and 6.
+
+Choose the **provider** for billing, the **model** for the work, and the
+**agent** for a reusable set of instructions. A Codex reviewer inherits
+its parent session's provider. To get a second model's opinion, start a
+separate session with that model.
 
 ## 1. Prepare a small test project
 
@@ -59,6 +126,18 @@ Run `/status` to check the model, then send this prompt.
 
 Expect a file read followed by `violet-42`. Exit with `/quit`. Repeat this
 test after switching providers to check that tool calls work.
+
+### Change the reasoning effort for one run
+
+Use `/model` to see which models and effort levels your account offers.
+For example, if Sol is available, repeat the test in a fresh session.
+
+```sh
+codex -m gpt-6.2-sol -c 'model_reasoning_effort="medium"' --sandbox read-only
+```
+
+Check `/status` before sending the prompt. Benchmark labels vary by provider.
+Use a supported setting if the CLI rejects one.
 
 ## 3. Add OpenRouter without changing your default
 
