@@ -22,6 +22,10 @@ Install any subset with the interactive `setup.sh` at the repo root, the notes b
 | [[Containers]] | lazydocker · dive | Docker TUI and image-layer inspection |
 | [[Python-and-Runtimes]] | uv · go | Python env management and the Go toolchain |
 
+## Optional coding agents
+
+- [[Custom-Coding-Agents]] — set up Codex CLI or Pi manually, switch between ChatGPT, OpenRouter and local models, and define a Codex reviewer.
+
 ## Terminal emulator (environment-specific)
 
 Not part of the portable toolkit. Use Ghostty on **Linux/macOS**; on **WSL** drive these tools through the Windows host terminal (e.g. Windows Terminal) instead.

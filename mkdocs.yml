@@ -65,6 +65,7 @@ nav:
   - Shell Power Layer: Shell-Power-Layer.md
   - Sessions & Files: Sessions-and-Files.md
   - Git & Dev Flow: Git-and-Dev-Flow.md
+  - Custom Coding Agents: Custom-Coding-Agents.md
   - Data Investigation CLI: Data-Investigation-CLI.md
   - Kubernetes:
       - Inspecting Kubeflow Pods: Inspecting-Kubeflow-Pods.md

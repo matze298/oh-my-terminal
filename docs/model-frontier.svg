@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="548" viewBox="0 0 1040 548" role="img" aria-labelledby="title desc">
+<title id="title">Cost and Intelligence Index score by reasoning mode</title>
+<desc id="desc">The cost frontier runs from Luna Low to Astra Max. Sol Medium scores 48 for 47 cents. The table below lists all points.</desc>
+<rect width="1040" height="548" fill="#fafbfc"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="15" fill="#23374a">
+<text x="70" y="30" text-anchor="start">Artificial Analysis v5.1     /     Intelligence Index ↑</text>
+<text x="770" y="30" text-anchor="start">Pareto frontier</text>
+<text x="920" y="30" text-anchor="start">Other settings</text>
+<circle cx="756" cy="24" r="6" fill="#007467"/><path d="M898 20l8 8m-8 0l8 -8" stroke="#af4a22" stroke-width="2.5"/>
+<path d="M70 466 L985 466" stroke="#dae2e8"/>
+<text x="55" y="471" text-anchor="end">0</text>
+<path d="M70 401 L985 401" stroke="#dae2e8"/>
+<text x="55" y="406" text-anchor="end">10</text>
+<path d="M70 336 L985 336" stroke="#dae2e8"/>
+<text x="55" y="341" text-anchor="end">20</text>
+<path d="M70 271 L985 271" stroke="#dae2e8"/>
+<text x="55" y="276" text-anchor="end">30</text>
+<path d="M70 206 L985 206" stroke="#dae2e8"/>
+<text x="55" y="211" text-anchor="end">40</text>
+<path d="M70 141 L985 141" stroke="#dae2e8"/>
+<text x="55" y="146" text-anchor="end">50</text>
+<path d="M70 76 L985 76" stroke="#dae2e8"/>
+<text x="55" y="81" text-anchor="end">60</text>
+<path d="M96 55 L96 466" stroke="#dae2e8"/>
+<text x="96" y="491" text-anchor="middle">$0.005</text>
+<path d="M177 55 L177 466" stroke="#dae2e8"/>
+<text x="177" y="491" text-anchor="middle">$0.01</text>
+<path d="M258 55 L258 466" stroke="#dae2e8"/>
+<text x="258" y="491" text-anchor="middle">$0.02</text>
+<path d="M365 55 L365 466" stroke="#dae2e8"/>
+<text x="365" y="491" text-anchor="middle">$0.05</text>
+<path d="M446 55 L446 466" stroke="#dae2e8"/>
+<text x="446" y="491" text-anchor="middle">$0.1</text>
+<path d="M528 55 L528 466" stroke="#dae2e8"/>
+<text x="528" y="491" text-anchor="middle">$0.2</text>
+<path d="M635 55 L635 466" stroke="#dae2e8"/>
+<text x="635" y="491" text-anchor="middle">$0.5</text>
+<path d="M716 55 L716 466" stroke="#dae2e8"/>
+<text x="716" y="491" text-anchor="middle">$1</text>
+<path d="M797 55 L797 466" stroke="#dae2e8"/>
+<text x="797" y="491" text-anchor="middle">$2</text>
+<path d="M904 55 L904 466" stroke="#dae2e8"/>
+<text x="904" y="491" text-anchor="middle">$5</text>
+<path d="M985 55 L985 466" stroke="#dae2e8"/>
+<text x="985" y="491" text-anchor="middle">$10</text>
+<text x="520" y="527" text-anchor="middle">Average cost per benchmark task (USD, log scale) · 21 Dec 2026</text>
+<polyline fill="none" stroke="#007467" stroke-width="3" points="91,408 365,362 458,343 501,330 539,232 611,213 627,154 665,135 679,128 731,115 818,89 858,83 960,70"/>
+<g transform="translate(91 408)"><title>Luna low · $0.0048 · 9</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(365 362)"><title>Luna medium · $0.05 · 16</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(458 343)"><title>Luna high · $0.11 · 19</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(501 330)"><title>Luna xhigh · $0.16 · 21</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(563 310)"><title>Luna max · $0.27 · 24</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
+<g transform="translate(501 408)"><title>Luna off · $0.16 · 9</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
+<g transform="translate(539 232)"><title>Sol low · $0.22 · 36</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(627 154)"><title>Sol medium · $0.47 · 48</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(665 135)"><title>Sol high · $0.65 · 51</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(679 128)"><title>Sol xhigh · $0.73 · 52</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(731 115)"><title>Sol max · $1.14 · 54</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(611 213)"><title>Astra low · $0.41 · 39</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(737 115)"><title>Astra medium · $1.2 · 54</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
+<g transform="translate(818 89)"><title>Astra high · $2.39 · 58</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(858 83)"><title>Astra xhigh · $3.37 · 59</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(960 70)"><title>Astra max · $8.06 · 61</title><circle r="6" fill="#007467" stroke="white" stroke-width="1.5"/></g>
+<g transform="translate(711 232)"><title>DeepSeek high · $0.96 · 36</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
+<g transform="translate(712 219)"><title>DeepSeek max · $0.97 · 38</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
+<g transform="translate(715 226)"><title>Mistral max · $0.99 · 37</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
+<g transform="translate(894 187)"><title>Kimi max · $4.59 · 43</title><path d="M-4 -4L4 4M-4 4L4 -4" stroke="#af4a22" stroke-width="2.5"/></g>
+<text x="100" y="386" text-anchor="start">Luna low</text>
+<text x="360" y="344" text-anchor="end">Luna medium</text>
+<text x="565" y="332" text-anchor="start">Luna max</text>
+<text x="450" y="378" text-anchor="start">Luna high</text>
+<text x="487" y="435" text-anchor="start">Luna off</text>
+<text x="502" y="228" text-anchor="end">Sol low</text>
+<text x="626" y="210" text-anchor="start">Astra low</text>
+<text x="614" y="140" text-anchor="end">Sol medium</text>
+<text x="700" y="94" text-anchor="end">Sol max</text>
+<text x="747" y="147" text-anchor="start">Astra medium</text>
+<text x="807" y="70" text-anchor="end">Astra high</text>
+<text x="970" y="52" text-anchor="end">Astra max</text>
+<text x="900" y="210" text-anchor="start">Kimi max</text>
+<text x="756" y="251" text-anchor="start">DeepSeek high / max</text>
+<text x="756" y="272" text-anchor="start">Mistral max</text>
+<path d="M719 221 L749 245" stroke="#af4a22"/>
+<path d="M721 227 L748 266" stroke="#af4a22"/>
+<path d="M748 140 L737 119" stroke="#af4a22"/>
+</g>
+</svg>
