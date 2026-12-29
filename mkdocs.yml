@@ -66,6 +66,7 @@ nav:
   - Sessions & Files: Sessions-and-Files.md
   - Git & Dev Flow: Git-and-Dev-Flow.md
   - Custom Coding Agents: Custom-Coding-Agents.md
+  - Local Coding Models: Local-Coding-Models.md
   - Data Investigation CLI: Data-Investigation-CLI.md
   - Kubernetes:
       - Inspecting Kubeflow Pods: Inspecting-Kubeflow-Pods.md

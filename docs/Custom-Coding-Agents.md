@@ -258,7 +258,9 @@ codex -c 'model_provider="openrouter"' \
 - **Local inference.** With [Ollama](https://docs.ollama.com/integrations/codex)
   installed and running in the same Linux environment, try a small model.
   The first pull downloads weights. Check `ollama ps` in a second terminal
-  during the test to see memory placement and context length.
+  during the test to see memory placement and context length. See
+  [Local Coding Models](Local-Coding-Models.md) for GPU setup, Qwen4
+  memory requirements and a hands-on test in WSL.
 
 ```sh
 ollama pull qwen3.5:4b

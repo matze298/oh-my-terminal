@@ -25,6 +25,7 @@ Install any subset with the interactive `setup.sh` at the repo root, the notes b
 ## Optional coding agents
 
 - [[Custom-Coding-Agents]] — set up Codex CLI or Pi manually, switch between ChatGPT, OpenRouter and local models, and define a Codex reviewer.
+- [[Local-Coding-Models]] — choose a model for an 8 GB GPU, run Ollama in WSL and test a fix with Codex or Pi.
 
 ## Terminal emulator (environment-specific)
 
